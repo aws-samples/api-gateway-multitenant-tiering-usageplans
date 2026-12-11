@@ -146,15 +146,15 @@ function deletePooledKeyById(tableName, id, pool, jwt, callback) {
           S: id,
         },
       },
-      // ConditionExpression: "#owner = :o",
-      // ExpressionAttributeNames: {
-      //   "#owner": "owner",
-      // },
-      // ExpressionAttributeValues: {
-      //   ":o": {
-      //     S: jwt.sub,
-      //   },
-      // },
+      ConditionExpression: "#owner = :o",
+      ExpressionAttributeNames: {
+        "#owner": "owner",
+      },
+      ExpressionAttributeValues: {
+        ":o": {
+          S: jwt.sub,
+        },
+      },
     })
     .promise()
     .then((data) => {
