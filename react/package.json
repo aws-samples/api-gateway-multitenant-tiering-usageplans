@@ -44,6 +44,6 @@
   "devDependencies": {
     "json-server": "^0.17.0",
     "react-scripts": "^5.0.0",
-    "webpack-dev-server": "^5.0.4"
+    "webpack-dev-server": "^5.2.6"
   }
 }
